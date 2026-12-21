@@ -1,0 +1,487 @@
+[
+  {
+    "slug": "pearl-d3-forte-tablet",
+    "name": "Pearl D3 Forte Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Calcium citrate maleate, methylcobalamin, vitamin D3, vitamin K2-7, magnesium and zinc.",
+    "image": "k3",
+    "variant": {
+      "id": "pearl-d3-forte-tablet-standard",
+      "pack": "10 × 1 × 10 tablets"
+    },
+    "relatedSlugs": [
+      "lcl-max-tablets",
+      "enzycute-10-tablet",
+      "hylo-knee-tablets"
+    ]
+  },
+  {
+    "slug": "lcl-max-tablets",
+    "name": "LCL Max Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "L-arginine, calcium citrate maleate and L-lysine.",
+    "image": "k4",
+    "variant": {
+      "id": "lcl-max-tablets-standard",
+      "pack": "1 × 10 tablets"
+    },
+    "relatedSlugs": [
+      "enzycute-10-tablet",
+      "hylo-knee-tablets",
+      "hyloget-sachet"
+    ]
+  },
+  {
+    "slug": "enzycute-10-tablet",
+    "name": "Enzycute 10 Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Ubidecarenone, lycopene, L-arginine, fatty acid and DHA.",
+    "image": "k5",
+    "variant": {
+      "id": "enzycute-10-tablet-standard",
+      "pack": "1 × 10 tablets"
+    },
+    "relatedSlugs": [
+      "hylo-knee-tablets",
+      "hyloget-sachet",
+      "lac-max-solution"
+    ]
+  },
+  {
+    "slug": "hylo-knee-tablets",
+    "name": "Hylo Knee Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Hyaluronic acid, Boswellia serrata extract, rosehip extract and devil’s claw.",
+    "image": "k6",
+    "variant": {
+      "id": "hylo-knee-tablets-standard",
+      "pack": "1 × 14 tablets"
+    },
+    "relatedSlugs": [
+      "hyloget-sachet",
+      "lac-max-solution",
+      "pri-nt-tablets"
+    ]
+  },
+  {
+    "slug": "hyloget-sachet",
+    "name": "HyloGet Sachet",
+    "range": "kotish-biotech",
+    "type": "Sachets",
+    "description": "Black pepper extract, Boswellia, collagen peptide, curcumin and sodium hyaluronate. Sugar free.",
+    "image": "k7",
+    "variant": {
+      "id": "hyloget-sachet-standard",
+      "pack": "10 × 10 g"
+    },
+    "relatedSlugs": [
+      "lac-max-solution",
+      "pri-nt-tablets",
+      "hylo-knee-injection"
+    ]
+  },
+  {
+    "slug": "lac-max-solution",
+    "name": "Lac Max Solution",
+    "range": "kotish-biotech",
+    "type": "Oral solution",
+    "description": "Lactulose solution.",
+    "image": "k8",
+    "variant": {
+      "id": "lac-max-solution-standard",
+      "pack": "150 ml"
+    },
+    "relatedSlugs": [
+      "pri-nt-tablets",
+      "hylo-knee-injection",
+      "pantoget-40"
+    ]
+  },
+  {
+    "slug": "pri-nt-tablets",
+    "name": "Pri-NT Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Pregabalin and nortriptyline.",
+    "image": "k9",
+    "variant": {
+      "id": "pri-nt-tablets-standard",
+      "pack": "10 × 10 tablets",
+      "strength": "75 mg + 10 mg"
+    },
+    "relatedSlugs": [
+      "hylo-knee-injection",
+      "pantoget-40",
+      "pantoget-dsr-capsules"
+    ]
+  },
+  {
+    "slug": "hylo-knee-injection",
+    "name": "Hylo Knee Injection",
+    "range": "kotish-biotech",
+    "type": "Injection",
+    "description": "Sodium hyaluronate in a sterile, single-use prefilled syringe. For administration by a healthcare professional.",
+    "image": "k10",
+    "variant": {
+      "id": "hylo-knee-injection-standard",
+      "pack": "4 ml prefilled syringe",
+      "strength": "1.5% w/v"
+    },
+    "relatedSlugs": [
+      "pantoget-40",
+      "pantoget-dsr-capsules",
+      "pregyam-75-capsules"
+    ]
+  },
+  {
+    "slug": "pantoget-40",
+    "name": "Pantoget 40 Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Pantoprazole gastro-resistant tablets IP.",
+    "image": "k11",
+    "variant": {
+      "id": "pantoget-40-standard",
+      "pack": "10 × 10 tablets",
+      "strength": "40 mg"
+    },
+    "relatedSlugs": [
+      "pantoget-dsr-capsules",
+      "pregyam-75-capsules",
+      "raavit-it-capsules"
+    ]
+  },
+  {
+    "slug": "pantoget-dsr-capsules",
+    "name": "Pantoget-DSR Capsules",
+    "range": "kotish-biotech",
+    "type": "Capsules",
+    "description": "Gastro-resistant pantoprazole and prolonged-release domperidone.",
+    "image": "k15",
+    "variant": {
+      "id": "pantoget-dsr-capsules-standard",
+      "pack": "10 × 10 capsules"
+    },
+    "relatedSlugs": [
+      "pregyam-75-capsules",
+      "raavit-it-capsules",
+      "teltish-40-am-tablets"
+    ]
+  },
+  {
+    "slug": "pregyam-75-capsules",
+    "name": "Pregyam-75 Capsules",
+    "range": "kotish-biotech",
+    "type": "Capsules",
+    "description": "Pregabalin capsules IP.",
+    "image": "k12",
+    "variant": {
+      "id": "pregyam-75-capsules-standard",
+      "pack": "10 × 10 capsules"
+    },
+    "relatedSlugs": [
+      "raavit-it-capsules",
+      "teltish-40-am-tablets",
+      "trulain-tablets"
+    ]
+  },
+  {
+    "slug": "raavit-it-capsules",
+    "name": "Raavit-IT Capsules",
+    "range": "kotish-biotech",
+    "type": "Capsules",
+    "description": "Enteric-coated rabeprazole and sustained-release itopride.",
+    "image": "k13",
+    "variant": {
+      "id": "raavit-it-capsules-standard",
+      "pack": "10 × 10 capsules",
+      "strength": "20 mg + 150 mg"
+    },
+    "relatedSlugs": [
+      "teltish-40-am-tablets",
+      "trulain-tablets",
+      "hysofine-eye-drops"
+    ]
+  },
+  {
+    "slug": "teltish-40-am-tablets",
+    "name": "Teltish 40-AM Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Telmisartan and amlodipine tablets IP.",
+    "image": "k14",
+    "variant": {
+      "id": "teltish-40-am-tablets-standard",
+      "pack": "10 × 15 tablets"
+    },
+    "relatedSlugs": [
+      "trulain-tablets",
+      "hysofine-eye-drops",
+      "nerivah-lc-tablets"
+    ]
+  },
+  {
+    "slug": "trulain-tablets",
+    "name": "TRULAIN Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Trypsin, bromelain and rutoside trihydrate.",
+    "image": "k21",
+    "variant": {
+      "id": "trulain-tablets-standard",
+      "pack": "1 × 10 tablets",
+      "strength": "96 mg + 180 mg + 200 mg"
+    },
+    "relatedSlugs": [
+      "hysofine-eye-drops",
+      "nerivah-lc-tablets",
+      "deeha-d3"
+    ]
+  },
+  {
+    "slug": "hysofine-eye-drops",
+    "name": "HysoFine Eye Drops",
+    "range": "kotish-biotech",
+    "type": "Drops",
+    "description": "Sodium hyaluronate eye drops.",
+    "image": "k18",
+    "variant": {
+      "id": "hysofine-eye-drops-standard",
+      "pack": "10 ml"
+    },
+    "relatedSlugs": [
+      "nerivah-lc-tablets",
+      "deeha-d3",
+      "deeha-d3-drops"
+    ]
+  },
+  {
+    "slug": "nerivah-lc-tablets",
+    "name": "Nerviha-LC Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "L-carnitine L-tartrate, L-arginine, vitamin E, cyanocobalamin and magnesium.",
+    "image": "k17",
+    "variant": {
+      "id": "nerivah-lc-tablets-standard",
+      "pack": "10 × 1 × 10 tablets"
+    },
+    "relatedSlugs": [
+      "deeha-d3",
+      "deeha-d3-drops",
+      "censiflora"
+    ]
+  },
+  {
+    "slug": "deeha-d3",
+    "name": "Deeha-D3",
+    "range": "kotish-biotech",
+    "type": "Oral solution",
+    "description": "Mango-flavoured cholecalciferol (vitamin D3) oral solution.",
+    "image": "k20",
+    "variant": {
+      "id": "deeha-d3-standard",
+      "pack": "4 × 5 ml",
+      "strength": "60,000 IU"
+    },
+    "relatedSlugs": [
+      "deeha-d3-drops",
+      "censiflora",
+      "ligargen-forte"
+    ]
+  },
+  {
+    "slug": "deeha-d3-drops",
+    "name": "Deeha-D3 Drops",
+    "range": "kotish-biotech",
+    "type": "Drops",
+    "description": "Cholecalciferol (vitamin D3) drops.",
+    "image": "k19",
+    "variant": {
+      "id": "deeha-d3-drops-standard",
+      "pack": "15 ml",
+      "strength": "800 IU"
+    },
+    "relatedSlugs": [
+      "censiflora",
+      "ligargen-forte",
+      "mgcom-d-tablets"
+    ]
+  },
+  {
+    "slug": "censiflora",
+    "name": "Censiflora",
+    "range": "kotish-biotech",
+    "type": "Oral suspension",
+    "description": "Bacillus clausii spores suspension. For oral use only.",
+    "image": "k16",
+    "variant": {
+      "id": "censiflora-standard",
+      "pack": "5 ml vial",
+      "strength": "2 billion spores / 5 ml"
+    },
+    "relatedSlugs": [
+      "ligargen-forte",
+      "mgcom-d-tablets",
+      "pearl-d3-forte-tablet"
+    ]
+  },
+  {
+    "slug": "ligargen-forte",
+    "name": "Ligargen Forte",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "L-arginine, type I collagen peptides, sodium hyaluronate, chondroitin sulfate and vitamin C.",
+    "image": "k22",
+    "variant": {
+      "id": "ligargen-forte-standard",
+      "pack": "Forte tablets"
+    },
+    "relatedSlugs": [
+      "mgcom-d-tablets",
+      "pearl-d3-forte-tablet",
+      "lcl-max-tablets"
+    ]
+  },
+  {
+    "slug": "mgcom-d-tablets",
+    "name": "MgCom-D Tablets",
+    "range": "kotish-biotech",
+    "type": "Tablets",
+    "description": "Magnesium glycine complex and vitamin D3.",
+    "image": "k23",
+    "variant": {
+      "id": "mgcom-d-tablets-standard",
+      "pack": "10 × 1 × 10 tablets"
+    },
+    "relatedSlugs": [
+      "pearl-d3-forte-tablet",
+      "lcl-max-tablets",
+      "enzycute-10-tablet"
+    ]
+  },
+  {
+    "slug": "instarub-hand-sanitizer",
+    "name": "INSTARUB Hand Sanitizer",
+    "range": "ayutics-derma",
+    "type": "Hand care",
+    "description": "Waterless hand sanitiser in a travel-size bottle.",
+    "image": "derma3",
+    "variant": {
+      "id": "instarub-hand-sanitizer-standard",
+      "pack": "100 ml"
+    },
+    "relatedSlugs": [
+      "v-inti-wash",
+      "p-inti-wash",
+      "parafine-for-ultra-dry-skin"
+    ]
+  },
+  {
+    "slug": "v-inti-wash",
+    "name": "V Inti Wash",
+    "range": "ayutics-derma",
+    "type": "Personal care",
+    "description": "Feminine intimate hygiene wash from Ayutics Derma.",
+    "image": "derma4",
+    "variant": {
+      "id": "v-inti-wash-standard",
+      "pack": "100 ml",
+      "strength": "pH 3.5"
+    },
+    "relatedSlugs": [
+      "p-inti-wash",
+      "parafine-for-ultra-dry-skin",
+      "ayuglow-facewash"
+    ]
+  },
+  {
+    "slug": "p-inti-wash",
+    "name": "P Inti Wash",
+    "range": "ayutics-derma",
+    "type": "Personal care",
+    "description": "Intimate wash for men from Ayutics Derma.",
+    "image": "derma5",
+    "variant": {
+      "id": "p-inti-wash-standard",
+      "pack": "100 ml"
+    },
+    "relatedSlugs": [
+      "parafine-for-ultra-dry-skin",
+      "ayuglow-facewash",
+      "nurisha-powder"
+    ]
+  },
+  {
+    "slug": "parafine-for-ultra-dry-skin",
+    "name": "ParaFine",
+    "range": "ayutics-derma",
+    "type": "Skin care",
+    "description": "White soft paraffin and liquid paraffin cream for ultra dry skin.",
+    "image": "derma7",
+    "variant": {
+      "id": "parafine-for-ultra-dry-skin-standard",
+      "pack": "60 g"
+    },
+    "relatedSlugs": [
+      "ayuglow-facewash",
+      "nurisha-powder",
+      "clorish-mouthwash"
+    ]
+  },
+  {
+    "slug": "ayuglow-facewash",
+    "name": "AyuGlow Facewash",
+    "range": "ayutics-derma",
+    "type": "Skin care",
+    "description": "AyuGlow face wash gel with niacinamide.",
+    "image": "derma6",
+    "variant": {
+      "id": "ayuglow-facewash-standard",
+      "pack": "Face wash gel"
+    },
+    "relatedSlugs": [
+      "nurisha-powder",
+      "clorish-mouthwash",
+      "instarub-hand-sanitizer"
+    ]
+  },
+  {
+    "slug": "nurisha-powder",
+    "name": "Nurisha Powder",
+    "range": "ayutics-derma",
+    "type": "Nutrition",
+    "description": "Powdered health drink with DHA.",
+    "image": "derma8",
+    "variant": {
+      "id": "nurisha-powder-standard",
+      "pack": "200 g"
+    },
+    "relatedSlugs": [
+      "clorish-mouthwash",
+      "instarub-hand-sanitizer",
+      "v-inti-wash"
+    ]
+  },
+  {
+    "slug": "clorish-mouthwash",
+    "name": "Clorish Mouthwash",
+    "range": "ayutics-derma",
+    "type": "Oral care",
+    "description": "Chlorhexidine gluconate mouthwash IP.",
+    "image": "clorish",
+    "variant": {
+      "id": "clorish-mouthwash-standard",
+      "pack": "150 ml"
+    },
+    "relatedSlugs": [
+      "instarub-hand-sanitizer",
+      "v-inti-wash",
+      "p-inti-wash"
+    ]
+  }
+]

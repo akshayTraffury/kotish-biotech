@@ -1,0 +1,52 @@
+[
+  [
+    {
+      "question": "What is Kotish Biotech?",
+      "answer": "Kotish Biotech Pvt Ltd is a multispecialty healthcare company established in 2018. We offer medicines, cosmetics and personal care products."
+    },
+    {
+      "question": "Where is your branch office?",
+      "answer": "B51/5, Somdutt Chamber 1, Bhikaji Cama Palace, New Delhi 110066."
+    },
+    {
+      "question": "When can I reach the team?",
+      "answer": "Our team is available Monday to Saturday, 9 am to 6 pm IST. Call +91 98705 67519 or email info@kotishbiotech.com."
+    },
+    {
+      "question": "How can I apply for a role?",
+      "answer": "Open Careers and share your details, the role you’re interested in and your CV with the team."
+    }
+  ],
+  [
+    {
+      "question": "How can I find a product?",
+      "answer": "Search the shop by name or ingredient, or filter the catalogue by range and product type."
+    },
+    {
+      "question": "How do I check a strength?",
+      "answer": "Use the product name and strength on your prescription or pack. If there is no exact match, ask the team to confirm the details before proceeding."
+    },
+    {
+      "question": "Who can advise me about a medicine?",
+      "answer": "Ask your doctor or pharmacist about suitability, dose, interactions and alternatives. Our team can help with pack and availability enquiries."
+    }
+  ],
+  [
+    {
+      "question": "How do I request an order?",
+      "answer": "Add products to your cart, check the strength or pack and set the quantity. Add your contact details and review the request, then send it through WhatsApp or email."
+    },
+    {
+      "question": "Can I ask about more than one product?",
+      "answer": "Yes. Add products from the catalogue or choose Add another product in the cart. Each item has its own quantity and pack selection."
+    },
+    {
+      "question": "When is my order confirmed?",
+      "answer": "Kotish will check your request and confirm price, availability, prescription requirements and delivery directly with you. No payment is collected here."
+    },
+    {
+      "question": "How do I request a bulk quote?",
+      "answer": "Select Request a quote on the contact page and include product names, quantities and the delivery city."
+    }
+  ]
+]
